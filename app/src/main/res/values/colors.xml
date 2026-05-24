@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Colors -->
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D1B6E</color>
+    <color name="primary_light">#3949AB</color>
+    <color name="accent">#00BCD4</color>
+    <color name="accent_light">#4DD0E1</color>
+
+    <!-- Background Colors -->
+    <color name="bg_main">#0F1535</color>
+    <color name="bg_card">#1A2151</color>
+    <color name="bg_card_light">#212C5E</color>
+    <color name="bg_surface">#141E45</color>
+
+    <!-- Status Colors -->
+    <color name="color_present">#2E7D32</color>
+    <color name="color_absent">#C62828</color>
+    <color name="color_not_marked">#546E7A</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_hint">#607D8B</color>
+
+    <!-- Stat Card Colors -->
+    <color name="stat_blue">#1565C0</color>
+    <color name="stat_green">#2E7D32</color>
+    <color name="stat_purple">#6A1B9A</color>
+    <color name="stat_orange">#E65100</color>
+</resources>

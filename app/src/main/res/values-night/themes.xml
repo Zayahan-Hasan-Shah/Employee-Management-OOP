@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Dark theme — our app is already fully dark, same settings apply -->
+    <style name="Base.Theme.OOPProjects" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorPrimaryVariant">#0D1B6E</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#00BCD4</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:windowBackground">#0F1535</item>
+        <item name="android:statusBarColor">#0F1535</item>
+        <item name="android:navigationBarColor">#0F1535</item>
+    </style>
+
+    <style name="Theme.OOPProjects" parent="Base.Theme.OOPProjects" />
+</resources>

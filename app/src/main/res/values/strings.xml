@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Employee Management</string>
+    <string name="app_subtitle">HR Management System</string>
+    <string name="add_employee">Add Employee</string>
+    <string name="view_employees">View Employees</string>
+    <string name="attendance">Attendance</string>
+    <string name="employee_id">Employee ID</string>
+    <string name="name">Full Name</string>
+    <string name="department">Department</string>
+    <string name="position">Position</string>
+    <string name="email">Email Address</string>
+    <string name="phone">Phone Number</string>
+    <string name="save">Save Employee</string>
+    <string name="cancel">Cancel</string>
+    <string name="update">Update Employee</string>
+    <string name="delete">Delete Employee</string>
+    <string name="mark_present">Present</string>
+    <string name="mark_absent">Absent</string>
+    <string name="search_hint">Search by name, department...</string>
+    <string name="total_employees">Total Employees</string>
+    <string name="departments">Departments</string>
+    <string name="present_today">Present Today</string>
+</resources>
